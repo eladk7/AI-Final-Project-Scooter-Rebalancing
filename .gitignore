@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv/
+*.pyc
+*.pyo
+.vscode/
+.idea/
+.cursor/
+*.tmp
+.DS_Store
+Thumbs.db
