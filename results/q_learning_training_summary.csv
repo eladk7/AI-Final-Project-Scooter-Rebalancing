@@ -1,0 +1,2 @@
+episodes,training_steps,training_seconds,q_states,q_entries,final_epsilon
+3000,72000,26.881661199964583,11256,22403,0.05
