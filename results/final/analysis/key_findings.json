@@ -1,0 +1,13 @@
+{
+  "best_reward": "Beam Search",
+  "best_service_rate": "Genetic Algorithm",
+  "lowest_unmet_demand": "Genetic Algorithm",
+  "fastest_policy": "No Rebalancing",
+  "lowest_operational_cost": "No Rebalancing",
+  "lowest_traced_memory": "Greedy",
+  "selected_rl_model": "Q-Learning-30000",
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 2026,
+  "confidence_level": 0.95,
+  "final_evaluation_episodes": 1000
+}

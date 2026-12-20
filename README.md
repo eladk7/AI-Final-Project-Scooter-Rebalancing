@@ -103,3 +103,29 @@ Stage 11 development checkpoint.
 
 Final experiments, resource measurements, statistical
 analysis and the academic report remain separate stages.
+
+## Final experiments
+
+    .\.venv\Scripts\python.exe -m experiments.optimize_rl
+    .\.venv\Scripts\python.exe -m experiments.run_final_experiments
+    .\.venv\Scripts\python.exe -m experiments.analyze_final_results
+
+Final experiment results are stored in results/final.
+
+Statistical analysis files are stored in
+results/final/analysis.
+
+Figures are stored in results/figures.
+
+The experimental methodology is documented in docs.
+
+The final evaluation includes 1000 main episodes,
+60 separate memory measurements and 80 sensitivity
+episodes.
+
+Statistical analysis uses paired bootstrap confidence
+intervals against the Greedy baseline.
+
+Stage 12 research checkpoint: implementation,
+experiments and statistical analysis completed,
+subject to successful automated validation.

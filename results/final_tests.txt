@@ -24,6 +24,15 @@ test_reproducible_demand (test_environment.TestEnvironment.test_reproducible_dem
 test_reset_reproducibility (test_environment.TestEnvironment.test_reset_reproducibility) ... ok
 test_scooter_conservation (test_environment.TestEnvironment.test_scooter_conservation) ... ok
 test_truck_capacity (test_environment.TestEnvironment.test_truck_capacity) ... ok
+test_constant_confidence_interval (test_final_analysis.TestFinalAnalysis.test_constant_confidence_interval) ... ok
+test_descriptive_records (test_final_analysis.TestFinalAnalysis.test_descriptive_records) ... ok
+test_figures (test_final_analysis.TestFinalAnalysis.test_figures) ... ok
+test_key_findings (test_final_analysis.TestFinalAnalysis.test_key_findings) ... ok
+test_overall_paired_records (test_final_analysis.TestFinalAnalysis.test_overall_paired_records) ... ok
+test_paired_records (test_final_analysis.TestFinalAnalysis.test_paired_records) ... ok
+test_rankings (test_final_analysis.TestFinalAnalysis.test_rankings) ... ok
+test_reproducible_bootstrap (test_final_analysis.TestFinalAnalysis.test_reproducible_bootstrap) ... ok
+test_sensitivity_records (test_final_analysis.TestFinalAnalysis.test_sensitivity_records) ... ok
 test_final_results (test_final_experiments.TestFinalExperiments.test_final_results) ... 
 FINAL RESULTS VALIDATION PASSED
 ok
@@ -71,6 +80,6 @@ test_terminal_update (test_q_learning.TestQLearning.test_terminal_update) ... ok
 test_training_smoke (test_q_learning.TestQLearning.test_training_smoke) ... ok
 
 ----------------------------------------------------------------------
-Ran 67 tests in 8.782s
+Ran 76 tests in 13.393s
 
 OK
