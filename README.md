@@ -129,3 +129,28 @@ intervals against the Greedy baseline.
 Stage 12 research checkpoint: implementation,
 experiments and statistical analysis completed,
 subject to successful automated validation.
+
+## Final Submission
+
+Author: Elad Keisar
+
+### Complete Academic Report
+
+[Final Report](docs/Elad_Keisar_AI_Complete_Report.docx)
+
+### Hebrew Interactive Simulator
+
+    python -m streamlit run app.py
+
+### Automated Tests
+
+    python -m experiments.run_tests
+
+### AI Development Conversation
+
+https://chatgpt.com/share/6b27d34c-3658-83ed-93bc-81f665de6270
+
+### GitHub Repository
+
+https://github.com/eladk7/AI-Final-Project-Scooter-Rebalancing
+

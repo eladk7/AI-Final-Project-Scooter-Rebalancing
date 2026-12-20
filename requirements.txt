@@ -2,3 +2,6 @@
 pandas
 matplotlib
 gymnasium
+streamlit
+plotly
+python-docx
