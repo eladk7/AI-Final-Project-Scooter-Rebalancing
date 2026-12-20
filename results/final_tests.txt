@@ -61,6 +61,6 @@ test_terminal_update (test_q_learning.TestQLearning.test_terminal_update) ... ok
 test_training_smoke (test_q_learning.TestQLearning.test_training_smoke) ... ok
 
 ----------------------------------------------------------------------
-Ran 61 tests in 9.730s
+Ran 61 tests in 8.893s
 
 OK
