@@ -24,6 +24,16 @@ test_reproducible_demand (test_environment.TestEnvironment.test_reproducible_dem
 test_reset_reproducibility (test_environment.TestEnvironment.test_reset_reproducibility) ... ok
 test_scooter_conservation (test_environment.TestEnvironment.test_scooter_conservation) ... ok
 test_truck_capacity (test_environment.TestEnvironment.test_truck_capacity) ... ok
+test_final_results (test_final_experiments.TestFinalExperiments.test_final_results) ... 
+FINAL RESULTS VALIDATION PASSED
+ok
+test_independent_seeds (test_final_experiments.TestFinalExperiments.test_independent_seeds) ... ok
+test_memory_results (test_final_experiments.TestFinalExperiments.test_memory_results) ... ok
+test_scenarios (test_final_experiments.TestFinalExperiments.test_scenarios) ... ok
+test_selected_model (test_final_experiments.TestFinalExperiments.test_selected_model) ... Selected RL model: Q-Learning-30000
+Validation reward: 127.2725
+ok
+test_sensitivity_results (test_final_experiments.TestFinalExperiments.test_sensitivity_results) ... ok
 test_crossover (test_genetic.TestGeneticAgent.test_crossover) ... ok
 test_environment_not_modified (test_genetic.TestGeneticAgent.test_environment_not_modified) ... ok
 test_final_hour (test_genetic.TestGeneticAgent.test_final_hour) ... ok
@@ -61,6 +71,6 @@ test_terminal_update (test_q_learning.TestQLearning.test_terminal_update) ... ok
 test_training_smoke (test_q_learning.TestQLearning.test_training_smoke) ... ok
 
 ----------------------------------------------------------------------
-Ran 61 tests in 8.893s
+Ran 67 tests in 8.782s
 
 OK
