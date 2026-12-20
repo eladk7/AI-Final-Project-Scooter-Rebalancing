@@ -1,53 +1,105 @@
-﻿# AI Final Project - Scooter Fleet Rebalancing
+﻿# Electric Scooter Fleet Rebalancing
 
-## Overview
+Academic artificial intelligence project comparing search,
+evolutionary optimization and reinforcement learning.
 
-An academic Master's degree final project in Artificial Intelligence.
+## Objective
 
-The project investigates electric scooter fleet rebalancing
-in a dynamic urban environment.
+Maximize served customer trips while minimizing unmet
+demand and operational relocation costs.
 
-## Objectives
+## Simulation
 
-- Improve scooter availability.
-- Reduce unmet customer demand.
-- Minimize redistribution costs.
-- Compare different AI approaches.
+- Five urban zones
+- 100 electric scooters
+- One relocation truck
+- Truck capacity: 20 scooters
+- 24 hourly decision steps
+- Synthetic stochastic origin-destination demand
+- Fixed distance matrix
+- Gymnasium-compatible environment
+- Reproducible random seeds
 
 ## Algorithms
 
-1. Greedy baseline
-2. Beam Search
-3. Genetic Algorithm
-4. Q-Learning
+| Algorithm | Approach |
+|---|---|
+| No Rebalancing | Control policy |
+| Greedy | Immediate reward optimization |
+| Beam Search | Limited-width lookahead |
+| Genetic Algorithm | Evolutionary optimization |
+| Q-Learning | Tabular reinforcement learning |
 
-## Initial Simulation Configuration
+## Reward
 
-- 5 urban zones
-- 100 electric scooters
-- 1 redistribution truck
-- Truck capacity: 20 scooters
-- 24 hourly time steps
-- Stochastic synthetic demand
+Reward = served - 2 * unmet - 0.5 * distance - 0.1 * relocated
 
-## Technologies
+Invalid actions incur an additional penalty.
 
-- Python
-- Gymnasium
-- NumPy
-- Pandas
-- Matplotlib
-- Git and GitHub
+## Installation
 
-## Repository Structure
+    python -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 
-- src/: Simulation and algorithms
-- experiments/: Training and evaluation
-- tests/: Automated tests
-- results/: Experimental results and figures
-- docs/: Academic documentation
+## Run simulation
 
-## Project Status
+    .\.venv\Scripts\python.exe main.py
 
-Initial infrastructure under development.
-No experimental results are available yet.
+## Train Q-Learning
+
+    .\.venv\Scripts\python.exe -m experiments.train_rl --episodes 3000
+
+## Compare all agents
+
+    .\.venv\Scripts\python.exe -m experiments.run_all_agents
+
+## Run tests
+
+    .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+
+## Validate project
+
+    .\.venv\Scripts\python.exe -m experiments.validate_project
+
+## Experimental methodology
+
+- Identical demand seeds across policies.
+- Training seeds: 10000-12999.
+- Preliminary evaluation seeds: 100-109.
+- Frozen Q-Learning policy during evaluation.
+- Planning agents use expected rather than realized future demand.
+
+## Evaluation metrics
+
+- Served trips
+- Unmet demand
+- Service rate
+- Truck distance
+- Relocated scooters
+- Cumulative reward
+- Execution time
+- Invalid actions
+
+## Limitations
+
+- Synthetic rather than real-world demand.
+- Simplified travel and relocation assumptions.
+- Deterministic expected-demand planning approximation.
+- Discretized Q-Learning states.
+- Preliminary hyperparameters.
+- No guarantee of global optimality or RL convergence.
+
+## Project structure
+
+- src/: simulation and algorithms
+- experiments/: training and evaluation
+- tests/: unit and integration tests
+- results/: experimental outputs and trained model
+- docs/: project documentation
+
+## Status
+
+Stage 11 development checkpoint.
+
+Final experiments, resource measurements, statistical
+analysis and the academic report remain separate stages.
